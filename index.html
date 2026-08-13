@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zander SMP | Minecraft Survival Server</title>
+    <meta name="description" content="Zander SMP - A Minecraft survival server built for adventure, community, and fun.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Minecraft-style font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="/" class="logo">
+                <span class="logo-cube">⛏</span>
+                <span>ZANDER <strong>SMP</strong></span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#join">Join</a>
+            </nav>
+
+            <a href="#join" class="nav-button">PLAY NOW</a>
+
+        </div>
+    </header>
+
+
+    <!-- Hero -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    SURVIVAL SERVER
+                </div>
+
+                <h1>
+                    ZANDER
+                    <span>SMP</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    Build. Explore. Survive.
+                </p>
+
+                <p class="hero-description">
+                    A Minecraft survival experience built for players who want
+                    adventure, freedom, and a community to call home.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#join" class="button primary">
+                        JOIN THE SERVER
+                    </a>
+
+                    <a href="#features" class="button secondary">
+                        EXPLORE
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
+
+        </section>
+
+
+        <!-- Server Info -->
+        <section class="server-bar">
+
+            <div class="server-info">
+
+                <div class="server-item">
+                    <span class="server-label">SERVER IP</span>
+                    <span class="server-value" id="server-ip">
+                        play.zandersmp.xyz
+                    </span>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="server-item">
+                    <span class="server-label">VERSION</span>
+                    <span class="server-value">
+                        1.21+
+                    </span>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="server-item">
+                    <span class="server-label">TYPE</span>
+                    <span class="server-value">
+                        SURVIVAL
+                    </span>
+                </div>
+
+                <button class="copy-button" onclick="copyIP()">
+                    COPY IP
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features -->
+        <section class="section" id="features">
+
+            <div class="section-header">
+                <span class="section-tag">WHY ZANDER SMP</span>
+
+                <h2>
+                    YOUR WORLD.
+                    <span>YOUR STORY.</span>
+                </h2>
+
+                <p>
+                    Zander SMP gives you the freedom to play Minecraft
+                    your way while being part of an active community.
+                </p>
+            </div>
+
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚔</div>
+
+                    <h3>ADVENTURE</h3>
+
+                    <p>
+                        Explore a world filled with places to discover,
+                        resources to collect, and adventures waiting around
+                        every corner.
+                    </p>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="feature-icon">🏠</div>
+
+                    <h3>BUILD</h3>
+
+                    <p>
+                        Create your own base, build massive projects,
+                        or start a settlement with your friends.
+                    </p>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+
+                    <h3>COMMUNITY</h3>
+
+                    <p>
+                        Meet other players, form alliances, create
+                        rivalries, and make your mark on the server.
+                    </p>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="feature-icon">🌎</div>
+
+                    <h3>OPEN WORLD</h3>
+
+                    <p>
+                        The world is yours to explore. Travel far,
+                        establish your territory, and build your legacy.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About -->
+        <section class="about section" id="about">
+
+            <div class="about-content">
+
+                <span class="section-tag">ABOUT THE SERVER</span>
+
+                <h2>
+                    MORE THAN
+                    <span>JUST SURVIVAL.</span>
+                </h2>
+
+                <p>
+                    Zander SMP is a Minecraft server focused on giving
+                    players a place to build, explore, and create their
+                    own stories.
+                </p>
+
+                <p>
+                    Whether you're here to build an enormous kingdom,
+                    explore the world with friends, or simply survive
+                    another night, there's a place for you here.
+                </p>
+
+                <a href="#join" class="button primary">
+                    START PLAYING
+                </a>
+
+            </div>
+
+            <div class="about-card">
+
+                <div class="minecraft-grid"></div>
+
+                <div class="about-card-content">
+                    <span>WELCOME TO</span>
+                    <strong>ZANDER SMP</strong>
+                    <small>EST. 2026</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Join -->
+        <section class="join section" id="join">
+
+            <div class="join-box">
+
+                <span class="section-tag">READY TO PLAY?</span>
+
+                <h2>
+                    ENTER THE
+                    <span>WORLD.</span>
+                </h2>
+
+                <p>
+                    Grab your pickaxe, launch Minecraft, and join Zander SMP.
+                </p>
+
+                <div class="ip-box">
+
+                    <div>
+                        <small>SERVER ADDRESS</small>
+                        <strong>play.zandersmp.xyz</strong>
+                    </div>
+
+                    <button onclick="copyIP()">
+                        COPY
+                    </button>
+
+                </div>
+
+                <p class="join-note">
+                    Java Edition • 1.21+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-cube">⛏</span>
+                    <span>ZANDER <strong>SMP</strong></span>
+                </div>
+
+                <p>
+                    Your world. Your story.
+                </p>
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#join">Join</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <span>© 2026 Zander SMP. All rights reserved.</span>
+            <span>Not affiliated with Mojang Studios or Microsoft.</span>
+        </div>
+
+    </footer>
+
+
+    <!-- Copy IP -->
+    <div class="toast" id="toast">
+        Server IP copied!
+    </div>
+
+
+    <script>
+        function copyIP() {
+            const ip = "play.zandersmp.xyz";
+
+            navigator.clipboard.writeText(ip).then(() => {
+                const toast = document.getElementById("toast");
+
+                toast.classList.add("show");
+
+                setTimeout(() => {
+                    toast.classList.remove("show");
+                }, 2500);
+            });
+        }
+    </script>
+
+</body>
+</html>
